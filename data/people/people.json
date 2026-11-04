@@ -869,6 +869,21 @@
         "links": {
             "linkedin": "https://www.linkedin.com/in/sarin-i%C3%A7-095b06205/"
         }
+    },
+
+    {
+        "id": "zehra-nehir-durak",
+        "name": "Zehra Nehir Durak",
+        "role": "Undergraduate",
+        "education": [
+            
+        ],
+        "img": "pictures/zehra-nehir-durak.jpg",
+        "about": "Computer Science BSc and Finance Minor",
+        "bio": "Zehra Nehir Durak is an undergraduate student in Computer Science and Engineering with a minor in Finance at Sabancı University. She has research experience in machine learning, natural language processing and time series forecasting. She completed a research internship at the ML4ED Lab at EPFL, where she worked on extracting insights from real-life dialogues. Her current research interests include machine learning applications and the interpretability of large language models (LLMs).",
+        "links": {
+            "linkedin": "https://www.linkedin.com/in/zehra-nehir-durak-0185881ba/"
+        }
     }
 
 ]
