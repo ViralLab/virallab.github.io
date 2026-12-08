@@ -55,8 +55,16 @@
                 "name": "Journal"
             },
             {
+                "source": "files/2026-gym.pdf",
+                "name": "PDF"
+            },
+            {
                 "source":"https://arxiv.org/abs/2501.01779",
                 "name":"ArXiv"
+            },
+            {
+                "source": "bibtex/epj2026gym.bib",
+                "name": "BibTeX"
             }
         ]
     },
