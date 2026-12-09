@@ -1,4 +1,5 @@
 [
+
     {
         "type": "preprint",
         "year": 2026,
@@ -8,6 +9,20 @@
         "links":[
             {
                 "source": "https://arxiv.org/abs/2609.31297",
+                "name": "Preprint"
+            }
+        ]
+    },
+
+    {
+        "type": "preprint",
+        "year": 2026,
+        "topics": ["Comp. Soc. Sci."],
+        "image": "images/2026-aiswarm.png",
+        "text": "<b>AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities</b><br>Jonas R. Kunst, Daniel T. Schroeder, Mohammed K. A. Abdulzahra, David Agranovich, Dolores Albarracin, Sacha Altay, Lisa P. Argyle, Andrea Baronchelli, Joshua Becker, Battista Biggio, Sarah Birch, William J. Brady, Nadia M. Brashier, Kathleen M. Carley, Stefano Cresci, Renee DiResta, Ullrich K. H. Ecker, James Evans, Lisa K. Fazio, Faisal Feroz, Emilio Ferrara, David Garcia, Sandra González-Bailón, Philipp Hacker, Manoel Horta Ribeiro, Stephan Lewandowsky, Siwei Lyu, Ferran Martinez i Coma, Filippo Menczer, Brent Mittelstadt, Mohsen Mosleh, Septiaji Eko Nugroho, Chinasa T. Okolo, Lukasz Olejnik, Jürgen Pfeffer, Clara Pretus, Walter Quattrociocchi, Steve Rathje, Jon Roozenbeek, 'Gbenga Sesan, Peter Stone, Benjamin Strick, Heidi Tworek, Risto Uuk, Jay J. Van Bavel, <u>Onur Varol</u>, Luisa Verdoliva, Claire Wardle, Rory White, Jillian C. York, Savvas Zannettou, Anton Gollwitzer<br><i>Under Review</i>",
+        "links":[
+            {
+                "source": "https://arxiv.org/abs/2612.12012",
                 "name": "Preprint"
             }
         ]
